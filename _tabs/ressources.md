@@ -75,6 +75,12 @@ order: 4
 | **GTFOBins**                                | [gtfobins.org](https://gtfobins.org/)                                                                                                |
 
 
+### Windows pentest
+| Ressource                                   | Lien                                                                                                                                 |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| **LOLBAS**                                  | [lolbas-project.github.io](https://lolbas-project.github.io/)                                                                        |
+
+
 ### Reverse Shell
 
 | Ressource                             | Lien                                                                                                                 |

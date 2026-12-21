@@ -18,3 +18,4 @@ order: 3
 | Nexus | HackTheBox | Linux | Easy | [Write-up]({{ '/posts/HackTheBox-nexus/' | relative_url }}) |
 | U.A. High School | TryHackMe | Linux | Easy | [Write-up]({{ '/posts/TryHackMe-HighSchool/' | relative_url }}) |
 | Wgel CTF | TryHackMe | Linux | Easy | [Write-up]({{ '/posts/TryHackMe-wgel/' | relative_url }}) |
+| Simple CTF | TryHackMe | Linux | Easy | [Write-up]({{ '/posts/TryHackMe-SimpleCTF/' | relative_url }}) |
