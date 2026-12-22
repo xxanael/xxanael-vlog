@@ -8,11 +8,6 @@ order: 4
 
 # 📚 Ressources Cybersécurité
 
-> [!info] À propos
-> Collection de sites, outils et blogs utiles pour le pentest, les CTF et l'apprentissage en cybersécurité.
-
----
-
 ## 🔎 Reverse Engineering
 
 | Ressource | Description | Lien |
@@ -57,11 +52,6 @@ order: 4
 
 
 ### Élévation de privilèges
-
-> [!tip] LinPEAS et LinEnum
-> Énumère automatiquement les configurations erronées, fichiers sensibles et permissions excessives sur un système Linux.
-
-
 
 | Ressource                                   | Lien                                                                                                                                 |
 | ------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
@@ -108,14 +98,15 @@ order: 4
 | ------------------- | -------------------------------------------------------------------- |
 | **kur0sh1r0**       | [kur0sh1r0.tech](https://kur0sh1r0.tech/#certifications)             |
 | **emma_aura**       | [emma-aura.github.io](https://emma-aura.github.io/blog-ctf-chirpy-/) |
+| **sh4d0w**          | [abielatk-sudo.github.io](https://abielatk-sudo.github.io/)          |
 | **foundhack**       | [foundhack.github.io](https://foundhack.github.io/)                  |
 | **h4ckyou**         | [h4ckyou.github.io](https://h4ckyou.github.io/)                      |
-| **Breaches Africa** | [Breaches.africa/](https://breaches.africa/)                 |
+| **Breaches Africa** | [Breaches.africa/](https://breaches.africa/)                         |
 | **@sirpedrotavares** | [Red teaming and malware analysis](https://gitbook.seguranca-informatica.pt/) |
 | **ℕყא**             | [nyx-deb.vercel.app](https://nyx-deb.vercel.app/)                    |
-| **ka3n1x**             | [ka3n1x.io](https://ka3n1x.io/)                    |
-| **jaxafed**             | [jaxafed.io](https://jaxafed.github.io/)                    |
-
+| **ka3n1x**          | [ka3n1x.io](https://ka3n1x.io/)                                      |
+| **jaxafed**         | [jaxafed.io](https://jaxafed.github.io/)                             |
+| **HackTricks**       | [hacktricks.wiki](https://hacktricks.wiki/)                         |
 
 ---
 
