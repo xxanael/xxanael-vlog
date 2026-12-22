@@ -20,3 +20,4 @@ order: 3
 | Wgel CTF | TryHackMe | Linux | Easy | [Write-up]({{ '/posts/TryHackMe-wgel/' | relative_url }}) |
 | Simple CTF | TryHackMe | Linux | Easy | [Write-up]({{ '/posts/TryHackMe-SimpleCTF/' | relative_url }}) |
 | Netwoked | HackTheBox | Linux | Easy | [Write-up]({{ '/posts/HackTheBox-Networked/' | relative_url }}) |
+| Lame | HackTheBox | Linux | Easy | [Write-up]({{ '/posts/HackTheBox-Lame/' | relative_url }}) |
