@@ -22,3 +22,4 @@ order: 3
 | Netwoked | HackTheBox | Linux | Easy | [Write-up]({{ '/posts/HackTheBox-Networked/' | relative_url }}) |
 | Lame | HackTheBox | Linux | Easy | [Write-up]({{ '/posts/HackTheBox-Lame/' | relative_url }}) |
 | knife | HackTheBox | Linux | Easy | [Write-up]({{ '/posts/HackTheBox-knife/' | relative_url }}) |
+| irked | HackTheBox | Linux | Easy | [Write-up]({{ '/posts/HackTheBox-irked/' | relative_url }}) |
