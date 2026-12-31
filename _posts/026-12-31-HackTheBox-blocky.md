@@ -53,7 +53,7 @@ Sans plus tarder, je décide donc d'utiliser WPScan afin d'énumérer les diffé
 wpscan --url http://blocky.htb -e u
 ```
 
-## Sortie du scan (sans la bannière)
+## Sortie du scan
  
 ```text
 [+] URL: http://blocky.htb/ [10.129.165.148]
