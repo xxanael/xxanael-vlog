@@ -53,11 +53,95 @@ Sans plus tarder, je décide donc d'utiliser WPScan afin d'énumérer les diffé
 wpscan --url http://blocky.htb -e u
 ```
 
+## Sortie du scan (sans la bannière)
+ 
+```text
+[+] URL: http://blocky.htb/ [10.129.165.148]
+[+] Started: Thu Dec 31 01:06:47 2026
+[+] Command Line: wpscan --url http://blocky.htb -e u
+[+] Hostname: kali
+ 
+Interesting Finding(s):
+ 
+[+] Headers
+ | Interesting Entry: Server: Apache/2.4.18 (Ubuntu)
+ | Found By: Headers (Passive Detection)
+ | Confidence: 100%
+ 
+[+] XML-RPC seems to be enabled: http://blocky.htb/xmlrpc.php
+ | Found By: Direct Access (Aggressive Detection)
+ | Confidence: 100%
+ | References:
+ |  - http://codex.wordpress.org/XML-RPC_Pingback_API
+ |  - https://www.rapid7.com/db/modules/auxiliary/scanner/http/wordpress_ghost_scanner/
+ |  - https://www.rapid7.com/db/modules/auxiliary/dos/http/wordpress_xmlrpc_dos/
+ |  - https://www.rapid7.com/db/modules/auxiliary/scanner/http/wordpress_xmlrpc_login/
+ |  - https://www.rapid7.com/db/modules/auxiliary/scanner/http/wordpress_pingback_access/
+ 
+[+] WordPress readme found: http://blocky.htb/readme.html
+ | Found By: Direct Access (Aggressive Detection)
+ | Confidence: 100%
+ 
+[+] Upload directory has listing enabled: http://blocky.htb/wp-content/uploads/
+ | Found By: Direct Access (Aggressive Detection)
+ | Confidence: 100%
+ 
+[+] The external WP-Cron seems to be enabled: http://blocky.htb/wp-cron.php
+ | Found By: Direct Access (Aggressive Detection)
+ | Confidence: 60%
+ | References:
+ |  - https://www.iplocation.net/defend-wordpress-from-ddos
+ |  - https://github.com/wpscanteam/wpscan/issues/1299
+ 
+[+] WordPress version 4.8 identified (Insecure, released on 2017-06-08).
+ | Found By: Rss Generator (Passive Detection)
+ |  - http://blocky.htb/index.php/feed/, <generator>https://wordpress.org/?v=4.8</generator>
+ | Confirmed By: Rss Generator (Passive Detection)
+ |  - http://blocky.htb/index.php/comments/feed/, <generator>https://wordpress.org/?v=4.8</generator>
+ 
+[+] WordPress theme in use: twentyseventeen
+ | Location: http://blocky.htb/wp-content/themes/twentyseventeen/
+ | Last Updated: 2026-08-18 10:00pm GMT (4 months ago, per WordPress.org)
+ | Active Installs: 300,000 (per WordPress.org)
+ | Readme: http://blocky.htb/wp-content/themes/twentyseventeen/README.txt
+ | [!] The version is out of date, the latest version is 4.1
+ | Style URL: http://blocky.htb/wp-content/themes/twentyseventeen/style.css?ver=4.8
+ | Style Name: Twenty Seventeen
+ | Style URI: https://wordpress.org/themes/twentyseventeen/
+ | Description: Twenty Seventeen brings your site to life with header video and immersive featured images. With a fo...
+ | Author: the WordPress team
+ | Author URI: https://wordpress.org/
+ |
+ | Found By: Css Style In Homepage (Passive Detection)
+ |
+ | Version: 1.3 (80% confidence)
+ | Found By: Style (Passive Detection)
+ |  - http://blocky.htb/wp-content/themes/twentyseventeen/style.css?ver=4.8, Match: 'Version: 1.3'
+ 
+[+] Enumerating Users (via Passive and Aggressive Methods)
+ 
+[+] notch
+ | Found By: Author Posts - Author Pattern (Passive Detection)
+ 
+[+] Notch
+ | Found By: Rss Generator (Passive Detection)
+ Brute Forcing Author IDs - Time: 00:00:03 (10 / 10) 100.00% Time: 00:00:03
+[i] 2 user(s) Identified.
+[!] No WPScan API Token given, as a result vulnerability data has not been output.
+[!] You can get a free API token with 25 daily requests by registering at https://wpscan.com/register
+[+] Finished: Thu Dec 31 01:07:52 2026
+[+] Requests Done: 57
+[+] Cached Requests: 7
+[+] Most response codes received: 404: 29, 200: 24, 500: 2, 302: 1, 301: 1
+[+] Data Sent: 14.818 KB
+[+] Data Received: 460.483 KB
+[+] Memory used: 210.723 MB
+[+] Elapsed time: 00:01:04
+```
+
 WPScan est un outil particulièrement pratique pour l'énumération des sites WordPress. Il permet notamment d'identifier certaines informations sur l'installation, les utilisateurs et les composants présents.
 
 Après quelques secondes, je découvre plusieurs informations intéressantes, notamment la version de WordPress utilisée, qui est la **4.8**, ainsi que le nom d'utilisateur du propriétaire du blog : `notch`.
-
-![wpscan](/assets/img/htb/blocky/wpscan.png)
 
 On remarque également que XML-RPC est activé et que le répertoire des uploads autorise le listing de son contenu.
 
