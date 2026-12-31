@@ -21,5 +21,6 @@ order: 3
 | Simple CTF | TryHackMe | Linux | Easy | [Write-up]({{ '/posts/TryHackMe-SimpleCTF/' | relative_url }}) |
 | Netwoked | HackTheBox | Linux | Easy | [Write-up]({{ '/posts/HackTheBox-Networked/' | relative_url }}) |
 | Lame | HackTheBox | Linux | Easy | [Write-up]({{ '/posts/HackTheBox-Lame/' | relative_url }}) |
-| knife | HackTheBox | Linux | Easy | [Write-up]({{ '/posts/HackTheBox-knife/' | relative_url }}) |
-| irked | HackTheBox | Linux | Easy | [Write-up]({{ '/posts/HackTheBox-irked/' | relative_url }}) |
+| Knife | HackTheBox | Linux | Easy | [Write-up]({{ '/posts/HackTheBox-knife/' | relative_url }}) |
+| Irked | HackTheBox | Linux | Easy | [Write-up]({{ '/posts/HackTheBox-irked/' | relative_url }}) |
+| Blocky | HackTheBox | Linux | Easy | [Write-up]({{ '/posts/HackTheBox-blocky/' | relative_url }}) |
